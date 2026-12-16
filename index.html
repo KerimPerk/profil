@@ -417,7 +417,7 @@ $('skills').innerHTML=sk.map(s=>`<div><h3>${s[0]}</h3><div class="chips">${s[1].
 
 const row=l=>`<div class="lv"><b>${l[2]?`<a href="${l[2]}" target="_blank" rel="noopener">${l[0]}</a>`:l[0]}</b><span>${l[1]}</span></div>`;
 $('langs').innerHTML=[['Deutsch','Muttersprache'],['Türkisch','fließend'],['Englisch','fließend'],['Spanisch','Schulkenntnisse (B1), Note 1+']].map(row).join('');
-$('certs').innerHTML=[['Schauspieldiplom','mit Auszeichnung, 2019','img/diplom.jpg'],['Google AI Essentials','Coursera, 2025','https://drive.google.com/file/d/1dACZXxpWrA8nnoZWwaPXLC1B8Ouk1w62/view'],['Prozessmanagement (BPM)','Udemy, 2026','https://drive.google.com/file/d/1o-7tVX3wJIpUYOrW7BmMlNJZFZgJAtY9/view'],['Barista Intermediate','Barista Kursu, 2016','img/barista.jpg'],['Mittlere Reife','Leistungsübersicht, Ø 1,3, 2015','img/leistung2015.jpg']].map(row).join('');
+$('certs').innerHTML=[['Schauspieldiplom','mit Auszeichnung, 2019','img/diplom.jpg'],['Google AI Essentials','Coursera, 2025','img/coursera.jpg'],['Prozessmanagement (BPM)','Udemy, 2026','img/udemy.jpg'],['Barista Intermediate','Barista Kursu, 2016','img/barista.jpg'],['Mittlere Reife','Leistungsübersicht, Ø 1,3, 2015','img/leistung2015.jpg']].map(row).join('');
 
 for(const b of document.querySelectorAll('.cp')){b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Kopiert'}catch(e){b.textContent='Bitte markieren'}setTimeout(()=>b.textContent=t,1800)})}
 
